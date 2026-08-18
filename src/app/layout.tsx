@@ -1,5 +1,4 @@
 import { CssBaseline } from '@mui/material';
-
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
