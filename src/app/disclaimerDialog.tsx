@@ -29,7 +29,7 @@ export default function DisclaimerDialog() {
     >
       <DialogTitle id="disclaimer-dialog-title">免責事項</DialogTitle>
       <DialogContent>
-        <DialogContentText id="disclaimer-dialog-description">
+        <DialogContentText id="disclaimer-dialog-description" component="div">
           <List>
             <ListItem>
               <ListItemText primary="本ツールは所得税法および租税特別措置法に基づき、家内労働者等の事業所得等の所得計算の特例の適用を受ける場合の必要経費の額を計算するものです。" />
