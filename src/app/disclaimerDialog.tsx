@@ -1,7 +1,5 @@
 'use client';
 
-import { useState } from 'react';
-
 import {
   Button,
   Dialog,
@@ -13,6 +11,7 @@ import {
   ListItem,
   ListItemText,
 } from '@mui/material';
+import { useState } from 'react';
 
 export default function DisclaimerDialog() {
   const [open, setOpen] = useState(true);
