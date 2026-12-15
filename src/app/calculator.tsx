@@ -1,7 +1,5 @@
 'use client';
 
-import { useState } from 'react';
-
 import {
   Container,
   FormControl,
@@ -13,6 +11,7 @@ import {
   Stack,
   TextField,
 } from '@mui/material';
+import { useState } from 'react';
 
 function calculateMinimumEmploymentIncomeDeduction(year: number) {
   if (year >= 2025) {
